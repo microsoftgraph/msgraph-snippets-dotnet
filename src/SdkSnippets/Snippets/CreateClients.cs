@@ -205,7 +205,7 @@ public static class CreateClients
     {
         // <IntegratedWindowsSnippet>
         [DllImport("user32.dll")]
-        static extern IntPtr GetForegroundWindow();
+        static extern nint GetForegroundWindow();
 
         // Get parent window handle
         var parentWindowHandle = GetForegroundWindow();
