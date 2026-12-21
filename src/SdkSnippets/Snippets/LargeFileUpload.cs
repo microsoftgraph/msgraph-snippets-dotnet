@@ -84,9 +84,9 @@ public static class LargeFileUpload
             // Upload the file
             var uploadResult = await fileUploadTask.UploadAsync(progress);
 
-            Console.WriteLine(uploadResult.UploadSucceeded ?
-                $"Upload complete, item ID: {uploadResult.ItemResponse.Id}" :
-                "Upload failed");
+            Console.WriteLine(uploadResult.UploadSucceeded
+                ? $"Upload complete, item ID: {uploadResult.ItemResponse.Id}"
+                : "Upload failed");
         }
         catch (ODataError ex)
         {

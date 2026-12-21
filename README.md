@@ -6,7 +6,7 @@ This repository contains sample snippets for the [Microsoft Graph .NET SDK](http
 
 ## Prerequisites
 
-- [.NET 7](https://dotnet.microsoft.com/download)
+- [.NET 11](https://dotnet.microsoft.com/download)
 
 ## Register an app in Azure Active Directory
 
